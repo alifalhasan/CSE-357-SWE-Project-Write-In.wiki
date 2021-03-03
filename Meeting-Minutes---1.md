@@ -1,7 +1,7 @@
-### Date/Location: 27-02-2021, Google Meet (meet.google.com/hes-jipv-aug)
-### Attendees: Alif (AF), Mehedi (MD), Fahim (FM), Forhad (FH), Hridoy (HD)
-### Start Time: 10:27PM
-### End Time: 11:24PM
+**Date/Location:** 27-02-2021, Google Meet (meet.google.com/hes-jipv-aug)
+**Attendees:** Alif (AF), Mehedi (MD), Fahim (FM), Forhad (FH), Hridoy (HD)
+**Start Time:** 10:27PM
+**End Time:** 11:24PM
 
 Decisions
 =========
