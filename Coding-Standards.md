@@ -1,6 +1,6 @@
 ### Coding Conventions:
-1.	Naming and declaration rules for variables and functions.
-2.	Rules for the use of white space, indentation, and comments.
+1. Naming and declaration rules for variables and functions.
+2. Rules for the use of white space, indentation, and comments.
 * Coding conventions secure quality:
 	1. 1. Improves code readability
 1. 1. Make code maintenance easier
