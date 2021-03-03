@@ -1,10 +1,10 @@
-Coding Conventions:
+### Coding Conventions:
 1.	Naming and declaration rules for variables and functions.
 2.	Rules for the use of white space, indentation, and comments.
-Coding conventions secure quality:
+* Coding conventions secure quality:
 1.	Improves code readability
 2.	Make code maintenance easier
-Always use the same naming convention for all your code. For example:
+* Always use the same naming convention for all your code. For example:
 1.	Do use camelCasing for variable and function arguments names;
 2.	Do use PascalCasing for function names and global variable;
 3.	Constants (like PI) written in UPPERCASE;
