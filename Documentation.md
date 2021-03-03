@@ -3,7 +3,8 @@
 ## Introduction:  
 
 In software engineering documentation is a very broad topic as documentation is no less important than building the software itself. Software development is not a single-phase work rather it consists of interdependent work sequence. And each phase can be documented for easier group work, co-ordination between developers and client and also for future software maintenance and upgrade. 
-![Documentation in different stages of software development](https://github.com/Write-IN/Write-In/blob/bd884d8233b7c743268af5104ecd100bc3a2a5af/images/wiki%20images/wiki_documentation.PNG)
+
+![Documentation in different stages of software development](https://github.com/Write-IN/Write-In/blob/b49dfa4ba45d45cd33b5da3873492fd7ecfb724b/images/wiki%20images/documentation/wiki_documentation.PNG)
 
 Figure: Documentation in various steps of software development 
 
@@ -117,7 +118,7 @@ It contains all necessary information about software maintenances and upgrades. 
 ## Documentation Tools: 
 
  As it is seen, documentation is a huge process which is done throughout the software development, various tools are used to do documentation easily in a faster way. Some available documentation tools and the tools we will use for our project are listed below: 
-![figure : table listing documentation tool](https://github.com/Write-IN/Write-In/blob/bd884d8233b7c743268af5104ecd100bc3a2a5af/images/wiki%20images/wike_doc_tool_table.PNG)
+![figure : table listing documentation tool](https://github.com/Write-IN/Write-In/blob/4896e76e8ce0930c8a1dd882f5aeca289e33c1d3/images/wiki%20images/documentation/wike_doc_tool_table.PNG)
 
 
 ## Necessity & Importance of documentations:  
