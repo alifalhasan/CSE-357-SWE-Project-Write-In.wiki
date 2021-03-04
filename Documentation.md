@@ -1,5 +1,5 @@
 # Documentation 
-
+***
 ## Introduction:  
 
 In software engineering documentation is a very broad topic as documentation is no less important than building the software itself. Software development is not a single-phase work rather it consists of interdependent work sequence. And each phase can be documented for easier group work, co-ordination between developers and client and also for future software maintenance and upgrade. 
@@ -8,9 +8,10 @@ In software engineering documentation is a very broad topic as documentation is 
 
 Figure: Documentation in various steps of software development 
 
+***
 ## Classification of documentation: 
 
-As it is said earlier, documentation is related to every phase of software development, it can be classified into several types **based on the step when documenting takes places**. Such classifications are briefly described below. 
+As it is said earlier, documentation is related to every phase of software development, _**it can be classified into several types based on the time/step when documenting takes places**_. Such classifications are briefly described below. 
 
 ###  Analytics/ Specification Manual: 
 This type of documentation takes place at analysis phase of development. Formal specifications, context diagram, dataflow diagram are few examples of specification manual. 
@@ -31,7 +32,7 @@ User manuals are important kind of documentation, as it is for the benefit of th
 
  
 
-Documentation can also be classified **based on medium they are made of**. This type of classification is described below: 
+Documentation can _**also be classified based on the platform/medium they are made of**_. This type of classification is described below: 
 
 ### Written Documentations:  
 
@@ -49,7 +50,7 @@ API docs, comments, example codes, unit tests
 
 Blog posts, Q/A sites, forums, talks, videos, meetups, supports, user-groups, conferences 
 
- 
+***
 
 ## Few other important documentations: 
 
@@ -89,38 +90,15 @@ It contains all necessary information about software maintenances and upgrades. 
 
  
 
- 
+***
 
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
 
 ## Documentation Tools: 
 
  As it is seen, documentation is a huge process which is done throughout the software development, various tools are used to do documentation easily in a faster way. Some available documentation tools and the tools we will use for our project are listed below: 
 ![figure : table listing documentation tool](https://github.com/Write-IN/Write-In/blob/4896e76e8ce0930c8a1dd882f5aeca289e33c1d3/images/wiki%20images/documentation/wike_doc_tool_table.PNG)
 
-
+***
 ## Necessity & Importance of documentations:  
 
 Documentation is as important as development of a mid-level/ large level software system. Because without it proper maintaining of the project is like a day dream. Different advantages that documentation provides indicated below. 
@@ -137,7 +115,7 @@ Documentation is as important as development of a mid-level/ large level softwar
 
 * Medium for transferring instruction between developer and user 
 
- 
+***
 
 ## Conclusions:  
 
@@ -150,7 +128,7 @@ When it comes to the choice of documentation tools, we chose tools giving priori
  
 
  
-
+***
  
 
  
