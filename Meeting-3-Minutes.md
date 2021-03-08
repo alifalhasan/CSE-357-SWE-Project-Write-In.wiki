@@ -1,0 +1,1 @@
+![Meeting 3 Minutes](https://raw.githubusercontent.com/Write-IN/Write-In/main/images/wiki%20images/meeting(3)%20minutes/Screenshot%20(40).png)
