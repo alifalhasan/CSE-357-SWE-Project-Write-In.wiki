@@ -1,0 +1,1 @@
+![meeting-2 agenda](https://github.com/Write-IN/Write-In/blob/c062aec9064b4f096440dc2306ab667725a71e31/images/wiki%20images/meeting_agenda_3_image.png)
