@@ -89,7 +89,7 @@ _Note_: Do not use tabs (tabulators) for indentation. Text editors interpret tab
 `        eyeColor: "blue"`<br>
 `    };`<br>
 * Short objects can be written compressed, on one line, like this:<br>
-`    var person = {firstName:"John", lastName:"Doe", age:50, eyeColor:"blue"};`
+`    var person = {firstName: "John", lastName: "Doe", age: 50, eyeColor: "blue"};`
 
 
 ### Line Length < 80:<br>
