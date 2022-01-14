@@ -2,7 +2,7 @@
 ***
 ### Introduction 
 
-The documentation tool that will be used for the project** Write-In** is - **“swagger-jsdoc “**. This library reads JSDoc-annotated source code and generates a documentation specification. 
+The documentation tool that will be used for the project **Write-In** is - **“swagger-jsdoc “**. This library reads JSDoc-annotated source code and generates a documentation specification. 
 
 ***
 
@@ -24,7 +24,7 @@ Node.js 12.x or higher versions
 
 * Then include the package to the file which is needed to be documented like this. 
 
-_const swaggerJsdoc = require('swagger-jsdoc'); _
+_const swaggerJsdoc = require('swagger-jsdoc');_
 
 * Then comment following JSDoc annotation. 
 
