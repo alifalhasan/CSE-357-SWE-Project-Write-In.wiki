@@ -22,12 +22,7 @@ Selecting the features for sprint-1 and allocating each feature to one of our te
 
 ### **Allocation of Features**: 
 
-Feature	Allocated Member	Deadline
-Sign In	FH	07-01-2022
-Sign Up	FM	07-01-2022
-Post Blog	MD	07-01-2022
-Open Posted Blog	HD	07-01-2022
-Blog Approval	AF	07-01-2022
+![](https://github.com/Write-IN/Write-In/blob/main/images/wiki%20images/Sprint%20-%201%20Process%20Report/Sprint%20-%201%20Process.png)
 
 
 
